@@ -1,0 +1,88 @@
+Sampling uniformity test
+========================
+  Mode                      : correct
+  Data file                 : data/Static/BTC.txt
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of intervals          : 2538921
+  Queries available         : 1000
+  Result size range tested  : [200, 20000]
+  Draws per result (E)      : 20
+  Samples per call          : 100
+  Seed                      : 12345
+QUERY idx=905 qstart=1015483 qend=1022359 k=9604 candidates=8 draws=192100 df=9603 chi2=9625.9956 exact=1 missing=0 extra=0 dups=0 outside=0 calls=1921 identical_calls=0 alloc_max_z=2.183 alloc_var_ratio=0.9346 truth_dups=0
+QUERY idx=383 qstart=4991516 qend=4998392 k=2302 candidates=12 draws=46100 df=2301 chi2=2276.5550 exact=1 missing=0 extra=0 dups=0 outside=0 calls=461 identical_calls=0 alloc_max_z=3.309 alloc_var_ratio=0.9518 truth_dups=0
+QUERY idx=645 qstart=5089046 qend=5095922 k=1280 candidates=10 draws=25600 df=1279 chi2=1220.0000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=256 identical_calls=0 alloc_max_z=1.825 alloc_var_ratio=1.0553 truth_dups=0
+QUERY idx=238 qstart=3549538 qend=3556414 k=3085 candidates=12 draws=61700 df=3084 chi2=3073.4000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=617 identical_calls=0 alloc_max_z=1.777 alloc_var_ratio=0.9615 truth_dups=0
+QUERY idx=703 qstart=3566384 qend=3573260 k=3557 candidates=13 draws=71200 df=3556 chi2=3381.7972 exact=1 missing=0 extra=0 dups=0 outside=0 calls=712 identical_calls=0 alloc_max_z=1.609 alloc_var_ratio=0.9991 truth_dups=0
+QUERY idx=125 qstart=2639709 qend=2646585 k=551 candidates=7 draws=11100 df=550 chi2=563.5283 exact=1 missing=0 extra=0 dups=0 outside=0 calls=111 identical_calls=0 alloc_max_z=1.329 alloc_var_ratio=0.9537 truth_dups=0
+QUERY idx=786 qstart=2950766 qend=2957642 k=3194 candidates=11 draws=63900 df=3193 chi2=3121.4165 exact=1 missing=0 extra=0 dups=0 outside=0 calls=639 identical_calls=0 alloc_max_z=2.107 alloc_var_ratio=1.0036 truth_dups=0
+QUERY idx=756 qstart=4531125 qend=4538001 k=1646 candidates=12 draws=33000 df=1645 chi2=1644.1102 exact=1 missing=0 extra=0 dups=0 outside=0 calls=330 identical_calls=0 alloc_max_z=1.208 alloc_var_ratio=1.0439 truth_dups=0
+QUERY idx=544 qstart=3948434 qend=3955310 k=4365 candidates=10 draws=87300 df=4364 chi2=4405.6000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=873 identical_calls=0 alloc_max_z=2.689 alloc_var_ratio=0.9714 truth_dups=0
+QUERY idx=456 qstart=1303991 qend=1310867 k=1689 candidates=11 draws=33800 df=1688 chi2=1592.4453 exact=1 missing=0 extra=0 dups=0 outside=0 calls=338 identical_calls=0 alloc_max_z=1.750 alloc_var_ratio=1.0456 truth_dups=0
+SUMMARY mode=correct tested=10 skipped_out_of_range=0 not_exact=0
+Sampling uniformity test
+========================
+  Mode                      : stdalias
+  Data file                 : data/Static/BTC.txt
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of intervals          : 2538921
+  Queries available         : 1000
+  Result size range tested  : [200, 20000]
+  Draws per result (E)      : 20
+  Samples per call          : 100
+  Seed                      : 12345
+QUERY idx=905 qstart=1015483 qend=1022359 k=9604 candidates=8 draws=192100 df=9603 chi2=9692.5887 exact=1 missing=0 extra=0 dups=0 outside=0 calls=1921 identical_calls=0 alloc_max_z=2.618 alloc_var_ratio=0.9959 truth_dups=0
+QUERY idx=383 qstart=4991516 qend=4998392 k=2302 candidates=12 draws=46100 df=2301 chi2=2237.0065 exact=1 missing=0 extra=0 dups=0 outside=0 calls=461 identical_calls=0 alloc_max_z=1.809 alloc_var_ratio=0.9817 truth_dups=0
+QUERY idx=645 qstart=5089046 qend=5095922 k=1280 candidates=10 draws=25600 df=1279 chi2=1219.4000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=256 identical_calls=0 alloc_max_z=1.964 alloc_var_ratio=0.9664 truth_dups=0
+QUERY idx=238 qstart=3549538 qend=3556414 k=3085 candidates=12 draws=61700 df=3084 chi2=3135.3000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=617 identical_calls=0 alloc_max_z=2.097 alloc_var_ratio=1.0087 truth_dups=0
+QUERY idx=703 qstart=3566384 qend=3573260 k=3557 candidates=13 draws=71200 df=3556 chi2=3504.4937 exact=1 missing=0 extra=0 dups=0 outside=0 calls=712 identical_calls=0 alloc_max_z=2.509 alloc_var_ratio=0.9814 truth_dups=0
+QUERY idx=125 qstart=2639709 qend=2646585 k=551 candidates=7 draws=11100 df=550 chi2=581.2000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=111 identical_calls=0 alloc_max_z=1.810 alloc_var_ratio=0.9828 truth_dups=0
+QUERY idx=786 qstart=2950766 qend=2957642 k=3194 candidates=11 draws=63900 df=3193 chi2=3121.7164 exact=1 missing=0 extra=0 dups=0 outside=0 calls=639 identical_calls=0 alloc_max_z=1.742 alloc_var_ratio=0.9740 truth_dups=0
+QUERY idx=756 qstart=4531125 qend=4538001 k=1646 candidates=12 draws=33000 df=1645 chi2=1603.5088 exact=1 missing=0 extra=0 dups=0 outside=0 calls=330 identical_calls=0 alloc_max_z=2.034 alloc_var_ratio=0.9631 truth_dups=0
+QUERY idx=544 qstart=3948434 qend=3955310 k=4365 candidates=10 draws=87300 df=4364 chi2=4350.4000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=873 identical_calls=0 alloc_max_z=1.759 alloc_var_ratio=0.9983 truth_dups=0
+QUERY idx=456 qstart=1303991 qend=1310867 k=1689 candidates=11 draws=33800 df=1688 chi2=1616.0314 exact=1 missing=0 extra=0 dups=0 outside=0 calls=338 identical_calls=0 alloc_max_z=2.078 alloc_var_ratio=1.0097 truth_dups=0
+SUMMARY mode=stdalias tested=10 skipped_out_of_range=0 not_exact=0
+Sampling uniformity test
+========================
+  Mode                      : reseed
+  Data file                 : data/Static/BTC.txt
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of intervals          : 2538921
+  Queries available         : 1000
+  Result size range tested  : [200, 20000]
+  Draws per result (E)      : 20
+  Samples per call          : 100
+  Seed                      : 12345
+QUERY idx=905 qstart=1015483 qend=1022359 k=9604 candidates=8 draws=192100 df=9603 chi2=16785447.1421 exact=1 missing=0 extra=0 dups=0 outside=0 calls=1921 identical_calls=2 alloc_max_z=1.185 alloc_var_ratio=1.0006 truth_dups=0
+QUERY idx=383 qstart=4991516 qend=4998392 k=2302 candidates=12 draws=46100 df=2301 chi2=893419.5045 exact=1 missing=0 extra=0 dups=0 outside=0 calls=461 identical_calls=0 alloc_max_z=1.639 alloc_var_ratio=1.0330 truth_dups=0
+QUERY idx=645 qstart=5089046 qend=5095922 k=1280 candidates=10 draws=25600 df=1279 chi2=253040.4000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=256 identical_calls=0 alloc_max_z=2.196 alloc_var_ratio=0.9646 truth_dups=0
+QUERY idx=238 qstart=3549538 qend=3556414 k=3085 candidates=12 draws=61700 df=3084 chi2=1506061.1000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=617 identical_calls=0 alloc_max_z=1.226 alloc_var_ratio=0.9945 truth_dups=0
+QUERY idx=703 qstart=3566384 qend=3573260 k=3557 candidates=13 draws=71200 df=3556 chi2=2347276.8388 exact=1 missing=0 extra=0 dups=0 outside=0 calls=712 identical_calls=0 alloc_max_z=1.868 alloc_var_ratio=1.0146 truth_dups=0
+QUERY idx=125 qstart=2639709 qend=2646585 k=551 candidates=7 draws=11100 df=550 chi2=50589.1658 exact=1 missing=0 extra=0 dups=0 outside=0 calls=111 identical_calls=0 alloc_max_z=0.873 alloc_var_ratio=1.0926 truth_dups=0
+QUERY idx=786 qstart=2950766 qend=2957642 k=3194 candidates=11 draws=63900 df=3193 chi2=1773449.1498 exact=1 missing=0 extra=0 dups=0 outside=0 calls=639 identical_calls=0 alloc_max_z=2.264 alloc_var_ratio=1.0419 truth_dups=0
+QUERY idx=756 qstart=4531125 qend=4538001 k=1646 candidates=12 draws=33000 df=1645 chi2=436696.9736 exact=1 missing=0 extra=0 dups=0 outside=0 calls=330 identical_calls=0 alloc_max_z=2.231 alloc_var_ratio=1.0941 truth_dups=0
+QUERY idx=544 qstart=3948434 qend=3955310 k=4365 candidates=10 draws=87300 df=4364 chi2=3189750.5000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=873 identical_calls=0 alloc_max_z=1.119 alloc_var_ratio=0.9872 truth_dups=0
+QUERY idx=456 qstart=1303991 qend=1310867 k=1689 candidates=11 draws=33800 df=1688 chi2=505109.0301 exact=1 missing=0 extra=0 dups=0 outside=0 calls=338 identical_calls=0 alloc_max_z=2.480 alloc_var_ratio=0.9042 truth_dups=0
+SUMMARY mode=reseed tested=10 skipped_out_of_range=0 not_exact=0
+Sampling uniformity test
+========================
+  Mode                      : biased
+  Data file                 : data/Static/BTC.txt
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of intervals          : 2538921
+  Queries available         : 1000
+  Result size range tested  : [200, 20000]
+  Draws per result (E)      : 20
+  Samples per call          : 100
+  Seed                      : 12345
+QUERY idx=905 qstart=1015483 qend=1022359 k=9604 candidates=8 draws=192100 df=9603 chi2=12396331.6512 exact=1 missing=0 extra=0 dups=0 outside=0 calls=1921 identical_calls=0 alloc_max_z=1989.945 alloc_var_ratio=3.5217 truth_dups=0
+QUERY idx=383 qstart=4991516 qend=4998392 k=2302 candidates=12 draws=46100 df=2301 chi2=1405411.6688 exact=1 missing=0 extra=0 dups=0 outside=0 calls=461 identical_calls=0 alloc_max_z=847.096 alloc_var_ratio=1.4581 truth_dups=0
+QUERY idx=645 qstart=5089046 qend=5095922 k=1280 candidates=10 draws=25600 df=1279 chi2=255271.2000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=256 identical_calls=0 alloc_max_z=318.604 alloc_var_ratio=1.4393 truth_dups=0
+QUERY idx=238 qstart=3549538 qend=3556414 k=3085 candidates=12 draws=61700 df=3084 chi2=1638744.4000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=617 identical_calls=0 alloc_max_z=816.923 alloc_var_ratio=1.3527 truth_dups=0
+QUERY idx=703 qstart=3566384 qend=3573260 k=3557 candidates=13 draws=71200 df=3556 chi2=3267019.0215 exact=1 missing=0 extra=0 dups=0 outside=0 calls=712 identical_calls=0 alloc_max_z=1239.771 alloc_var_ratio=1.7320 truth_dups=0
+QUERY idx=125 qstart=2639709 qend=2646585 k=551 candidates=7 draws=11100 df=550 chi2=56164.0944 exact=1 missing=0 extra=0 dups=0 outside=0 calls=111 identical_calls=0 alloc_max_z=153.172 alloc_var_ratio=1.4410 truth_dups=0
+QUERY idx=786 qstart=2950766 qend=2957642 k=3194 candidates=11 draws=63900 df=3193 chi2=4381758.2220 exact=1 missing=0 extra=0 dups=0 outside=0 calls=639 identical_calls=0 alloc_max_z=1315.030 alloc_var_ratio=2.1379 truth_dups=0
+QUERY idx=756 qstart=4531125 qend=4538001 k=1646 candidates=12 draws=33000 df=1645 chi2=1098134.4920 exact=1 missing=0 extra=0 dups=0 outside=0 calls=330 identical_calls=0 alloc_max_z=614.125 alloc_var_ratio=1.4562 truth_dups=0
+QUERY idx=544 qstart=3948434 qend=3955310 k=4365 candidates=10 draws=87300 df=4364 chi2=4221901.4000 exact=1 missing=0 extra=0 dups=0 outside=0 calls=873 identical_calls=0 alloc_max_z=1375.748 alloc_var_ratio=1.7115 truth_dups=0
+QUERY idx=456 qstart=1303991 qend=1310867 k=1689 candidates=11 draws=33800 df=1688 chi2=1571792.2829 exact=1 missing=0 extra=0 dups=0 outside=0 calls=338 identical_calls=0 alloc_max_z=706.148 alloc_var_ratio=2.1846 truth_dups=0
+SUMMARY mode=biased tested=10 skipped_out_of_range=0 not_exact=0

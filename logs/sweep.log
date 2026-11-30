@@ -1,0 +1,1332 @@
+### CONFIG extent=0.01 s=0
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.498943
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.010005
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 36.171
+
+Output
+  Total result [XOR]        : 1668449
+  Total querying time [secs]: 0.004420
+  Throughput [queries/sec]  : 226269.940038
+
+### CONFIG extent=0.01 s=0
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.540007
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.010005
+  Num of runs per query     : 1
+
+Output
+  Total result [XOR]        : 1668449
+  Total querying time [secs]: 0.004889
+  Throughput [queries/sec]  : 204540.805891
+
+### CONFIG extent=0.01 s=0
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.693926
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.486
+
+Output
+  Total result [XOR]        : 1668449
+  Total querying time [secs]: 0.005556
+  Throughput [queries/sec]  : 179995.320122
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.001503
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.004053
+
+### CONFIG extent=0.01 s=0
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.86242
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 13.132
+
+Output
+  Total result [XOR]        : 1668449
+  Total querying time [secs]: 0.0047385
+  Throughput [queries/sec]  : 211037
+
+### CONFIG extent=0.01 s=100
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.525126
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.010005
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 36.171
+
+Output
+  Sample size           : 100
+  Total Logs length     : 1127208
+  Total querying time [secs]: 0.007175
+  Total logging time [secs] : 0.003059
+  Total sampling time [secs]: 0.004116
+  Throughput [queries/sec]  : 139368.937451
+
+### CONFIG extent=0.01 s=100
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.548685
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.010005
+  Num of runs per query     : 1
+
+Output
+  Sample size               : 100
+  Total logs length         : 1127208
+  Total querying time [secs]: 0.005886
+  Total logging time [secs] : 0.004502
+  Total sampling time [secs]: 0.001384
+  Throughput [queries/sec]  : 169888.892664
+
+### CONFIG extent=0.01 s=100
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.683035
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.486
+
+Output
+  Sample size           : 100
+  Total logs length     : 1127208
+  Total querying time [secs]: 0.006344
+   Total logging time [secs] : 0.002768
+  Total sampling time [secs]: 0.003576
+  Throughput [queries/sec]  : 157634.225543
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.000766
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.002002
+
+### CONFIG extent=0.01 s=100
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.91967
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_0.01.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 13.132
+
+Output
+  Sample size           : 100
+  Total logs length     : 1127208
+  Total querying time [secs]: 0.0061041
+  Total logging time [secs] : 0.0023037
+  Total sampling time [secs]: 0.0038004
+  Throughput [queries/sec]  : 163824
+
+### CONFIG extent=0.1 s=0
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.484980
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.099994
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 219.764
+
+Output
+  Total result [XOR]        : 3030823
+  Total querying time [secs]: 0.011320
+  Throughput [queries/sec]  : 88339.222615
+
+### CONFIG extent=0.1 s=0
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.545807
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.099994
+  Num of runs per query     : 1
+
+Output
+  Total result [XOR]        : 3030823
+  Total querying time [secs]: 0.007688
+  Throughput [queries/sec]  : 130067.765306
+
+### CONFIG extent=0.1 s=0
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.6982
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.511
+
+Output
+  Total result [XOR]        : 3030823
+  Total querying time [secs]: 0.007912
+  Throughput [queries/sec]  : 126383.903746
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.004470
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.003443
+
+### CONFIG extent=0.1 s=0
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.94982
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 9.92
+
+Output
+  Total result [XOR]        : 3030823
+  Total querying time [secs]: 0.0097583
+  Throughput [queries/sec]  : 102477
+
+### CONFIG extent=0.1 s=100
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.523805
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.099994
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 219.764
+
+Output
+  Sample size           : 100
+  Total Logs length     : 3474772
+  Total querying time [secs]: 0.013078
+  Total logging time [secs] : 0.006500
+  Total sampling time [secs]: 0.006578
+  Throughput [queries/sec]  : 76466.045253
+
+### CONFIG extent=0.1 s=100
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.563168
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 0.099994
+  Num of runs per query     : 1
+
+Output
+  Sample size               : 100
+  Total logs length         : 3474772
+  Total querying time [secs]: 0.008987
+  Total logging time [secs] : 0.007618
+  Total sampling time [secs]: 0.001369
+  Throughput [queries/sec]  : 111270.598970
+
+### CONFIG extent=0.1 s=100
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.695576
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.511
+
+Output
+  Sample size           : 100
+  Total logs length     : 3474772
+  Total querying time [secs]: 0.006789
+   Total logging time [secs] : 0.002919
+  Total sampling time [secs]: 0.003870
+  Throughput [queries/sec]  : 147303.607465
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.000861
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.002057
+
+### CONFIG extent=0.1 s=100
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 3.01253
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_0.1.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 9.92
+
+Output
+  Sample size           : 100
+  Total logs length     : 3474772
+  Total querying time [secs]: 0.0066836
+  Total logging time [secs] : 0.0021153
+  Total sampling time [secs]: 0.0045683
+  Throughput [queries/sec]  : 149620
+
+### CONFIG extent=1 s=0
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.528157
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 2030.65
+
+Output
+  Total result [XOR]        : 1158309
+  Total querying time [secs]: 0.090619
+  Throughput [queries/sec]  : 11035.237721
+
+### CONFIG extent=1 s=0
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.561962
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+
+Output
+  Total result [XOR]        : 1158309
+  Total querying time [secs]: 0.051263
+  Throughput [queries/sec]  : 19507.132783
+
+### CONFIG extent=1 s=0
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.733893
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.505
+
+Output
+  Total result [XOR]        : 1158309
+  Total querying time [secs]: 0.045789
+  Throughput [queries/sec]  : 21839.449471
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.040538
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.005250
+
+### CONFIG extent=1 s=0
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 3.0437
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 6.542
+
+Output
+  Total result [XOR]        : 1158309
+  Total querying time [secs]: 0.0407872
+  Throughput [queries/sec]  : 24517.5
+
+### CONFIG extent=1 s=100
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.487064
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 2030.65
+
+Output
+  Sample size           : 100
+  Total Logs length     : 27457081
+  Total querying time [secs]: 0.071945
+  Total logging time [secs] : 0.041882
+  Total sampling time [secs]: 0.030063
+  Throughput [queries/sec]  : 13899.467928
+
+### CONFIG extent=1 s=100
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.527543
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+
+Output
+  Sample size               : 100
+  Total logs length         : 27457081
+  Total querying time [secs]: 0.038829
+  Total logging time [secs] : 0.037530
+  Total sampling time [secs]: 0.001299
+  Throughput [queries/sec]  : 25754.212101
+
+### CONFIG extent=1 s=100
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.693265
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.505
+
+Output
+  Sample size           : 100
+  Total logs length     : 27457081
+  Total querying time [secs]: 0.007111
+   Total logging time [secs] : 0.002973
+  Total sampling time [secs]: 0.004138
+  Throughput [queries/sec]  : 140631.152613
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.000935
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.002038
+
+### CONFIG extent=1 s=100
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.89084
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 6.542
+
+Output
+  Sample size           : 100
+  Total logs length     : 27457081
+  Total querying time [secs]: 0.0062699
+  Total logging time [secs] : 0.001515
+  Total sampling time [secs]: 0.0047549
+  Throughput [queries/sec]  : 159492
+
+### CONFIG extent=10 s=0
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.473778
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 10.000000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 16159.4
+
+Output
+  Total result [XOR]        : 629713
+  Total querying time [secs]: 0.675995
+  Throughput [queries/sec]  : 1479.301539
+
+### CONFIG extent=10 s=0
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.538088
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 10.000000
+  Num of runs per query     : 1
+
+Output
+  Total result [XOR]        : 629713
+  Total querying time [secs]: 0.319134
+  Throughput [queries/sec]  : 3133.483908
+
+### CONFIG extent=10 s=0
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.683672
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.032
+
+Output
+  Total result [XOR]        : 629713
+  Total querying time [secs]: 0.319175
+  Throughput [queries/sec]  : 3133.077465
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.314748
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.004427
+
+### CONFIG extent=10 s=0
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.88091
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 3.415
+
+Output
+  Total result [XOR]        : 629713
+  Total querying time [secs]: 0.376828
+  Throughput [queries/sec]  : 2653.73
+
+### CONFIG extent=10 s=100
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.477838
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 10.000000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 16159.4
+
+Output
+  Sample size           : 100
+  Total Logs length     : 249449405
+  Total querying time [secs]: 0.491435
+  Total logging time [secs] : 0.310882
+  Total sampling time [secs]: 0.180554
+  Throughput [queries/sec]  : 2034.855860
+
+### CONFIG extent=10 s=100
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.548677
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 10.000000
+  Num of runs per query     : 1
+
+Output
+  Sample size               : 100
+  Total logs length         : 249449405
+  Total querying time [secs]: 0.323745
+  Total logging time [secs] : 0.321706
+  Total sampling time [secs]: 0.002038
+  Throughput [queries/sec]  : 3088.854609
+
+### CONFIG extent=10 s=100
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.698032
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.032
+
+Output
+  Sample size           : 100
+  Total logs length     : 249449405
+  Total querying time [secs]: 0.007469
+   Total logging time [secs] : 0.003130
+  Total sampling time [secs]: 0.004339
+  Throughput [queries/sec]  : 133884.939283
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.001009
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.002121
+
+### CONFIG extent=10 s=100
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 3.02713
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_10.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 3.415
+
+Output
+  Sample size           : 100
+  Total logs length     : 249449405
+  Total querying time [secs]: 0.0072106
+  Total logging time [secs] : 0.0015475
+  Total sampling time [secs]: 0.0056631
+  Throughput [queries/sec]  : 138685
+
+### CONFIG extent=1 s=10
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.507409
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 2030.65
+
+Output
+  Sample size           : 10
+  Total Logs length     : 27457081
+  Total querying time [secs]: 0.069725
+  Total logging time [secs] : 0.044951
+  Total sampling time [secs]: 0.024774
+  Throughput [queries/sec]  : 14342.140364
+
+### CONFIG extent=1 s=10
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.547549
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+
+Output
+  Sample size               : 10
+  Total logs length         : 27457081
+  Total querying time [secs]: 0.038895
+  Total logging time [secs] : 0.038489
+  Total sampling time [secs]: 0.000406
+  Throughput [queries/sec]  : 25710.179431
+
+### CONFIG extent=1 s=10
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.690816
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.505
+
+Output
+  Sample size           : 10
+  Total logs length     : 27457081
+  Total querying time [secs]: 0.004238
+   Total logging time [secs] : 0.003059
+  Total sampling time [secs]: 0.001178
+  Throughput [queries/sec]  : 235988.200590
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.000943
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.002116
+
+### CONFIG extent=1 s=10
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.8424
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 6.542
+
+Output
+  Sample size           : 10
+  Total logs length     : 27457081
+  Total querying time [secs]: 0.0026179
+  Total logging time [secs] : 0.001563
+  Total sampling time [secs]: 0.0010549
+  Throughput [queries/sec]  : 381986
+
+### CONFIG extent=1 s=1000
+
+Interval tree
+=============
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+  Number of nodes           : 202145
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 54368596
+  Indexing time [secs]      : 0.483674
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : GOVERLAPS
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 2030.65
+
+Output
+  Sample size           : 1000
+  Total Logs length     : 27457081
+  Total querying time [secs]: 0.098038
+  Total logging time [secs] : 0.041842
+  Total sampling time [secs]: 0.056196
+  Throughput [queries/sec]  : 10200.136886
+
+### CONFIG extent=1 s=1000
+
+HINT^m
+======
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.033324
+
+
+Index
+  Optimizations             : SUBS+SORT+SS+CM-NOVLS
+  Num of bits               : 16
+  Max bits                  : 23
+  Num of partitions         : 131071
+  Num of Originals (In)     : 498958
+  Num of Originals (Aft)    : 2039963
+  Num of replicas (In)      : 2039963
+  Num of replicas (Aft)     : 3777946
+  Num of empty partitions   : 78706
+  Avg partition size        : 159.588089
+  Size [Bytes]              : 117064040
+  Indexing time [secs]      : 0.528387
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Avg query extent [%]      : 1.000000
+  Num of runs per query     : 1
+
+Output
+  Sample size               : 1000
+  Total logs length         : 27457081
+  Total querying time [secs]: 0.047465
+  Total logging time [secs] : 0.036556
+  Total sampling time [secs]: 0.010909
+  Throughput [queries/sec]  : 21068.244257
+
+### CONFIG extent=1 s=1000
+
+FIRAS with Interval Tree
+=======================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Avg interval extent [%]   : 0.0333245
+
+Index
+  Num of levels             : 23
+  Size [Bytes]              : 74679964
+  Indexing time [secs]      : 0.692465
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 15.505
+
+Output
+  Sample size           : 1000
+  Total logs length     : 27457081
+  Total querying time [secs]: 0.027322
+   Total logging time [secs] : 0.003109
+  Total sampling time [secs]: 0.024213
+  Throughput [queries/sec]  : 36601.211500
+
+Per-Structure Statistics
+  Array A size              : 20311368
+  Total Array A time [secs] : 0.000958
+  IT size                   : 54368596
+  Total stabbing time [secs]: 0.002151
+
+### CONFIG extent=1 s=1000
+
+Augmented Interval Tree (AIT)
+=============================
+Input
+  Data file                 : data/Static/BTC.txt
+  Num of intervals          : 2538921
+  Domain size               : 6876400
+  Height                    : 20
+
+Index
+  Num of levels             : 20
+  Size [Bytes]              : 266870656
+  Indexing time [secs]      : 2.90685
+  Num of nodes              : 125190
+  Num of intervals          : 0
+
+Queries
+  Query file                : data/Static/BTC_queries_1.txt
+  Predicate type            : 
+  Num of queries            : 1000
+  Num of runs per query     : 1
+  Avg num of nodes accessed : 6.542
+
+Output
+  Sample size           : 1000
+  Total logs length     : 27457081
+  Total querying time [secs]: 0.0360802
+  Total logging time [secs] : 0.0016424
+  Total sampling time [secs]: 0.0344378
+  Throughput [queries/sec]  : 27716
+

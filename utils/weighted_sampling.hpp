@@ -31,7 +31,15 @@ private:
     std::vector<unsigned int> array;
     std::vector<unsigned int> indices;
 
-    pcg32 mt;
+    // PATCH: one shared engine, seeded once from std::random_device.
+    // (A default-constructed pcg32 always starts from the same fixed state, and a new
+    // alias object is built for every sampling call.)
+    static pcg32 &engine()
+    {
+        static std::random_device rd;
+        static pcg32 gen((static_cast<uint64_t>(rd()) << 32) | rd());
+        return gen;
+    }
     std::uniform_int_distribution<> rnd_idx;
     std::uniform_int_distribution<> rnd_ths;
 
@@ -141,8 +149,8 @@ public:
     unsigned int get_indx()
     {
         // get random index & threshold
-        const unsigned int idx = rnd_idx(mt);
-        if (array[idx] > rnd_ths(mt)) return idx;
+        const unsigned int idx = rnd_idx(engine());
+        if (array[idx] > rnd_ths(engine())) return idx;
         return indices[idx];
     }
 
